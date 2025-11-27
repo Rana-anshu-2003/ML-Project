@@ -1,0 +1,71 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff; /* White background */
+    text-align: center;
+    color: #000; /* Black text */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.upload-form {
+    margin-top: 30px;
+}
+
+input[type="file"] {
+    background: #fff;
+    color: #000;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #000;
+    margin-bottom: 20px;
+}
+
+button, .btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+.result-card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 300px;
+    border: 1px solid #000;
+}
+
+.preview {
+    width: 250px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #000;
+}
+
+.prediction {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #000;
+}
